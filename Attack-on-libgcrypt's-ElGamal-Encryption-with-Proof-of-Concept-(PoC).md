@@ -1,6 +1,6 @@
 Joint work with Erik-Oliver Blass from Airbus.
 
-The textbook ElGamal implementation is not secure. If we use libgcrypt to encrypt messages directly, rather than using hybrid encryption, the security can be broken.
+The textbook ElGamal implementation is not secure. If we use libgcrypt to encrypt messages directly, rather than using for hybrid encryption, the security can be broken.
 
 I would give the basic idea as follows. Readers with modern algebra background can jump to @TElgamal 's explanation  [here](https://github.com/Legrandin/pycryptodome/issues/90#issuecomment-362217114). 
 
