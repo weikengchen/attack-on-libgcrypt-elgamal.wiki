@@ -45,5 +45,3 @@ Showing that our adversary makes 0% mistakes in guessing the messages if the two
 The problem can be fixed by using ElGamal carefully on the correct algebra group. Some results are given by @TElgamal and me on issue https://github.com/Legrandin/pycryptodome/issues/90 .
 
 If libgcrypt plans to limit the uses only to hybrid encryption, I think libgcrypt should announce it on the manual here: https://gnupg.org/documentation/manuals/gcrypt/Available-algorithms.html#Available-algorithms
-
-This bug is prevalent. It exists in legacy PyCrypto and libgcrypt (if used directly to encrypt messages).
